@@ -1,0 +1,7 @@
+# 运行依赖(截图/图像处理)
+mss>=9.0
+opencv-python>=4.5
+numpy>=1.21
+Pillow>=9.0
+
+# tkinter 由 Python 自带, 窗口/热键 API 用 ctypes, 无需额外安装
